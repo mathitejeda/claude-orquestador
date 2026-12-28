@@ -92,4 +92,6 @@ Para que cualquier subagente sin modelo explícito no herede Opus, en `~/.claude
 - Evals con `claude plugin eval` para que `/mejorar` valide que un cambio no empeora nada antes de proponerlo.
 - Arranque en frío de `/mejorar`: con 1-4 corridas, mostrar "qué aprendió" sin proponer cambios.
 
+Decisiones: [por qué no hay un grafo de código (por ahora)](docs/decisiones/001-codegraph.md).
+
 Ver [CHANGELOG](CHANGELOG.md).
